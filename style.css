@@ -1,0 +1,33 @@
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #fdfdfd; 
+    color: #1a1a1a;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in-section {
+    animation: fadeIn 1s ease-out forwards;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+.animate-pulse-subtle {
+    animation: pulse 2s infinite ease-in-out;
+}

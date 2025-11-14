@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CaptureMoments - Photography Studio</title>
+   
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <nav class="container mx-auto max-w-6xl px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-gray-800">CaptureMoments</a>
+            <div class="space-x-4 hidden md:block">
+                <a href="#about" class="text-gray-600 hover:text-gray-900 transition duration-300">About</a>
+                <a href="#gallery" class="text-gray-600 hover:text-gray-900 transition duration-300">Gallery</a>
+                <a href="#services" class="text-gray-600 hover:text-gray-900 transition duration-300">Services</a>
+                <a href="#task" class="text-gray-600 hover:text-gray-900 transition duration-300">Your Task</a>
+                <a href="#contact" class="bg-gray-800 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-gray-700 transition duration-300">Book Now</a>
+            </div>
+            
+            <button id="mobile-menu-btn" class="md:hidden p-2">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </nav>
+        
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-md">
+            <a href="#about" class="block py-2 px-4 text-gray-600 hover:bg-gray-50">About</a>
+            <a href="#gallery" class="block py-2 px-4 text-gray-600 hover:bg-gray-50">Gallery</a>
+            <a href="#services" class="block py-2 px-4 text-gray-600 hover:bg-gray-50">Services</a>
+            <a href="#task" class="block py-2 px-4 text-gray-600 hover:bg-gray-50">Your Task</a>
+            <a href="#contact" class="block py-2 px-4 text-white bg-gray-800 hover:bg-gray-700">Book Now</a>
+        </div>
+    </header>
+
+    
+    <main>
+
+        
+        <section class="h-[70vh] md:h-[90vh] flex items-center justify-center bg-gray-200 relative overflow-hidden">
+            
+            <img 
+                src="https://www.lcpmedia.com/hubfs/Blog%20Header%20Image%20(3).png" 
+                alt="Photographer holding a camera"
+                class="absolute inset-0 w-full h-full object-cover z-0"
+                onerror="this.src='https://placehold.co/1920x1080/e2e8f0/64748b?text=Hero+Image+Not+Found'; this.classList.add('grayscale');"
+            >
+            
+            <div class="absolute inset-0 bg-black/50 z-10"></div>
+            
+            
+            <div class="relative z-20 text-center text-white p-4 fade-in-section">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">Life is a story. Let's capture it.</h1>
+                <p class="text-lg md:text-xl mb-8 max-w-2xl">Professional photography for weddings, portraits, and events that last a lifetime.</p>
+                <a href="#contact" class="bg-white text-gray-900 px-8 py-3 rounded-lg text-lg font-semibold hover:bg-gray-200 transition duration-300 transform hover:scale-105 animate-pulse-subtle">Get in Touch</a>
+            </div>
+        </section>
+
+        <section id="about" class="py-20 md:py-32 bg-white fade-in-section">
+            <div class="container mx-auto max-w-6xl px-4 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img 
+                        src="https://images.unsplash.com/photo-1520333789090-1afc82db536a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%D&auto=format&fit=crop&w=1171&q=80" 
+                        alt="Photographer Alex" 
+                        class="rounded-lg shadow-xl w-full h-auto object-cover"
+                        onerror="this.src='https://placehold.co/600x400/e2e8f0/64748b?text=Alex'; this.classList.add('grayscale');"
+                    >
+                </div>
+                <div class="text-left">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 text-gray-800">Hi, I'm Alex.</h2>
+                    <p class="text-lg text-gray-600 mb-4">
+                        For over 10 years, I've had the privilege of turning fleeting moments into timeless memories. My passion is capturing the authentic emotion and beauty in every shot, whether it's the quiet smile, the joyous laugh, or the stunning landscape.
+                    </p>
+                    <p class="text-lg text-gray-600">
+                        My approach is simple: relaxed, natural, and personal. I want you to feel comfortable, so your true self can shine through.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+       
+        <section id="gallery" class="py-20 md:py-32 bg-gray-50 fade-in-section">
+            <div class="container mx-auto max-w-6xl px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">Our Work</h2>
+                
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                    
+                    <div class="group relative rounded-lg overflow-hidden shadow-md">
+                        <img src="https://www.weddingphotoplanet.com/admin_image/wid/hero_image4301662451660894944Untitled-1.jpg" alt="Wedding photo" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" onerror="this.src='https://placehold.co/400x300/e2e8f0/64748b?text=Wedding';">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all duration-300 flex items-end p-4">
+                            <h3 class="text-white text-xl font-semibold">Weddings</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="group relative rounded-lg overflow-hidden shadow-md">
+                        <img src="https://shotkit.com/wp-content/uploads/bb-plugin/cache/black-white-portrait-landscape-ade5826e329af05db2ec9fde4e5ade96-zybravgx2q47.jpg" alt="Portrait photo" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" onerror="this.src='https://placehold.co/400x300/e2e8f0/64748b?text=Portrait';">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all duration-300 flex items-end p-4">
+                            <h3 class="text-white text-xl font-semibold">Portraits</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="group relative rounded-lg overflow-hidden shadow-md">
+                        <img src="https://shotkit.com/wp-content/uploads/bb-plugin/cache/nature-photography-landscape-a892fa3059994f7f5119d4a53fadada3-zybravgx2q47.jpg" alt="Nature photo" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" onerror="this.src='https://placehold.co/400x300/e2e8f0/64748b?text=Nature';">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all duration-300 flex items-end p-4">
+                            <h3 class="text-white text-xl font-semibold">Nature</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="group relative rounded-lg overflow-hidden shadow-md md:col-span-2">
+                        <img src="https://colesclassroom.com/wp-content/uploads/2019/02/pexels-photo-1105666.jpeg" alt="Event photo" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" onerror="this.src='https://placehold.co/800x300/e2e8f0/64748b?text=Events';">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all duration-300 flex items-end p-4">
+                            <h3 class="text-white text-xl font-semibold">Events</h3>
+                        </div>
+                    </div>
+                    
+                    <div class="group relative rounded-lg overflow-hidden shadow-md">
+                        <img src="https://i.pinimg.com/originals/64/db/23/64db2349e913d276e4950425fbb8cc9c.webp" alt="Family photo" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" onerror="this.src='https://placehold.co/400x300/e2e8f0/64748b?text=Family';">
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-all duration-300 flex items-end p-4">
+                            <h3 class="text-white text-xl font-semibold">Family</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="services" class="py-20 md:py-32 bg-white fade-in-section">
+            <div class="container mx-auto max-w-6xl px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">Our Services</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <div class="border border-gray-200 p-8 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                        <h3 class="text-2xl font-semibold mb-4 text-gray-800">Weddings</h3>
+                        <p class="text-gray-600 mb-6">Full-day coverage to capture every special moment, from getting ready to the last dance.</p>
+                        <a href="#" class="text-gray-800 font-medium hover:text-gray-500 transition duration-300">Learn More &rarr;</a>
+                    </div>
+                    
+                    <div class="border border-gray-200 p-8 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                        <h3 class="text-2xl font-semibold mb-4 text-gray-800">Portraits</h3>
+                        <p class="text-gray-600 mb-6">Personal, family, or professional portraits in-studio or on-location.</p>
+                        <a href="#" class="text-gray-800 font-medium hover:text-gray-500 transition duration-300">Learn More &rarr;</a>
+                    </div>
+                    
+                    <div class="border border-gray-200 p-8 rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                        <h3 class="text-2xl font-semibold mb-4 text-gray-800">Events</h3>
+                        <p class="text-gray-600 mb-6">Corporate events, birthdays, and special occasions. We'll blend in to capture the atmosphere.</p>
+                        <a href="#" class="text-gray-800 font-medium hover:text-gray-500 transition duration-300">Learn More &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="task" class="py-20 md:py-32 bg-gray-800 text-white fade-in-section">
+            <div class="container mx-auto max-w-4xl px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Task: Project Brief</h2>
+                <div class="bg-white/10 p-8 md:p-12 rounded-lg shadow-2xl backdrop-blur-sm border border-white/20">
+                    <h3 class="text-2xl font-bold mb-4 text-green-300">Task 3: Advanced CSS Styling and Responsive Design</h3>
+                    <p class="text-lg mb-6 text-gray-200"><strong>Objective:</strong> Enhance CSS styling and make the webpage fully responsive.</p>
+                    <p class="text-lg text-gray-200 mb-2"><strong>Steps:</strong></p>
+                    <ul class="list-decimal list-inside space-y-2 text-gray-300 text-lg">
+                        <li>Create a more complex layout with multiple sections. (Like this page!)</li>
+                        <li>Experiment with CSS properties for advanced styling (e.g., transitions, animations).</li>
+                        <li>Utilize a CSS framework (e.g., Bootstrap) for a consistent and responsive UI. (We used Tailwind CSS!)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        
+        <section id="contact" class="py-20 md:py-32 bg-white fade-in-section">
+            <div class="container mx-auto max-w-2xl px-4">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">Book Your Session</h2>
+                <form action="#" method="POST" class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+                        <input type="text" id="name" name="name" class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-gray-800 focus:border-gray-800" required>
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                        <input type="email" id="email" name="email" class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-gray-800 focus:border-gray-800" required>
+                    </div>
+                    <div>
+                        <label for="service" class="block text-sm font-medium text-gray-700">What are you looking for?</label>
+                        <select id="service" name="service" class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-gray-800 focus:border-gray-800">
+                            <option>Wedding</option>
+                            <option>Portrait</option>
+                            <option>Event</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                        <textarea id="message" name="message" rows="4" class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-gray-800 focus:border-gray-800" required></textarea>
+                    </div>
+                    <div class="text-center">
+                        <button type="submit" class="inline-flex justify-center py-3 px-12 border border-transparent shadow-lg text-lg font-medium rounded-lg text-white bg-gray-800 hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-gray-800 transition duration-300">
+                            Send Inquiry
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-gray-400 py-12">
+        <div class="container mx-auto max-w-6xl px-4 text-center">
+            <p>&copy; 2024 CaptureMoments. All rights reserved.</p>
+            <p class="text-sm mt-2">Built with DkTech</p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
